@@ -1,0 +1,8 @@
+{
+  "default_enabled": true,
+  "auto_resolution": true,
+  "ad_blocking": true,
+  "button_url": "https://google.com",
+  "toggle_keybind": "138",
+  "website_toggle_keybind": "139"
+}

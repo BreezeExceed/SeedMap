@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ChunkBaseUI 1.5.6 Configuration",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "default_enabled": {
+      "type": "boolean",
+      "const": true
+    },
+    "auto_resolution": {
+      "type": "boolean",
+      "const": true
+    },
+    "ad_blocking": {
+      "type": "boolean",
+      "const": true
+    },
+    "button_url": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1023,
+      "pattern": "^(https?://)?[^\\s]+$",
+      "default": "https://google.com"
+    },
+    "toggle_keybind": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]{0,2})$",
+      "default": "138",
+      "description": "Android KEYCODE for open/close MCSeedMap Bedrock map. F8 = 138; 0 disables. Set from in-game Mod Menu key capture."
+    },
+    "website_toggle_keybind": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]{0,2})$",
+      "default": "139",
+      "description": "Android KEYCODE for open/hide Google or custom website. F9 = 139; 0 disables. Configurable through the in-game Mod Menu."
+    }
+  },
+  "required": [
+    "default_enabled",
+    "auto_resolution",
+    "ad_blocking",
+    "button_url",
+    "toggle_keybind",
+    "website_toggle_keybind"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "same_package_member_files": true,
+  "unchanged_files_sha256": {
+    "chunkbase_ui/LICENSE.txt": "d725e6898a2cec85a8d1c6c55ac288daa47cf9eb73a973c0ab9964f45f1fd5d3",
+    "chunkbase_ui/config/config.json": "068048839fe4914ed128f8205dceb3f6f0f1a77df7dc834b15a096ec5ee9ef03",
+    "chunkbase_ui/config/config.schema.json": "b755ce87a1c5dd51e8eacc27faeb06f9c604bb7d4b74f6e3cf37ecc27bd8bc12",
+    "chunkbase_ui/resources/adblock/hosts.txt": "9e84356897e3b736c2321ec96b526e1126938d5a04c5c70944142148507b8351",
+    "chunkbase_ui/resources/adblock/url_tokens.txt": "ec0060d19614e98b57949221e814b400b69e6498c20538b5e28bd69a4e82d296",
+    "chunkbase_ui/resources/buttons/chest_minecart.svg": "5e56116cb1f8c7b3f3d4673f50222ef000d290c3ac8c12b4021762b2bb6c7893",
+    "chunkbase_ui/resources/buttons/chest_minecart_aft.png": "f8e521c406b8a6bedddf90e9bea2a7a982586b10280076e79047ec7188465e62",
+    "chunkbase_ui/resources/buttons/chest_minecart_bfr.png": "6d7f40db0cf9d7193bc49b1610e078ad1b6d1073af23c8d5df1fc94b2293b1bf",
+    "chunkbase_ui/resources/buttons/template_aft.png": "6b9a3e622c43e5f484a41003ec5c8c16fa10fa95b9749808be16f42c38f71550",
+    "chunkbase_ui/resources/buttons/template_bfr.png": "41f996b1f8e32edfd0a40a980b2f5623ef4aa7e5ecd25aa558564206790ecd19",
+    "chunkbase_ui/resources/chunkbase_button.png": "2f26cf0a628db02003532d591aa9d883e137e8a2d3af666c1ee2e57e83163f89"
+  },
+  "changed_members": [
+    "chunkbase_ui/libchunkbase_ui.so",
+    "chunkbase_ui/manifest.json",
+    "chunkbase_ui/resources/compatibility.json"
+  ],
+  "unchanged_feature_translation_units": [
+    "src/ActivityResolver.cpp",
+    "src/AdBlockClientDex.cpp",
+    "src/AdBlockData.cpp",
+    "src/AdBlocker.cpp",
+    "src/AndroidWebViewController.cpp",
+    "src/ChunkBaseChrome.cpp",
+    "src/DrawCommandAppender.cpp",
+    "src/IconData.cpp",
+    "src/JniHelpers.cpp",
+    "src/ModContextResolver.cpp",
+    "src/ResponsiveLayout.cpp",
+    "src/RuntimeLog.cpp",
+    "src/RuntimeSupport.cpp",
+    "src/SettingsStorage.cpp",
+    "src/TextUtil.cpp",
+    "src/WebViewCommon.cpp",
+    "src/WebsiteChrome.cpp",
+    "src/WebsiteWebViewController.cpp",
+    "src/main.cpp"
+  ],
+  "old_mask_acceptance_superset": true,
+  "package_sha256": "2ab68ea04c305dc53b97b5ff7fec506c95b5f1245c96aa69775c8451e891b0a5",
+  "note": "Compared the original source and archive, not a live old preloader."
+}

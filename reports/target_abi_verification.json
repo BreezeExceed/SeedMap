@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "preloader_sha256": "27879afa43167230ca826a2b399ac993c8703136fb6b756460148f0146cd9db8",
+  "verified_symbols": {
+    "Infos": {
+      "rva": "0x62820",
+      "symbol_size": 464,
+      "matches": 1
+    },
+    "Toggle": {
+      "rva": "0x62da0",
+      "symbol_size": 128,
+      "matches": 1
+    },
+    "Config": {
+      "rva": "0x62e20",
+      "symbol_size": 316,
+      "matches": 1
+    },
+    "Draw": {
+      "rva": "0x65e24",
+      "symbol_size": 2416,
+      "matches": 1
+    },
+    "ButtonInfo": {
+      "rva": "0x62f60",
+      "symbol_size": 5264,
+      "matches": 1
+    },
+    "ButtonIcon": {
+      "rva": "0x64830",
+      "symbol_size": 460,
+      "matches": 1
+    },
+    "ButtonEvent": {
+      "rva": "0x649fc",
+      "symbol_size": 140,
+      "matches": 1
+    },
+    "KeyEvent": {
+      "rva": "0x6fb2c",
+      "symbol_size": 44,
+      "matches": 1
+    },
+    "ButtonCountTarget": {
+      "rva": "0x76358",
+      "symbol_size": 84,
+      "matches": 1
+    },
+    "RevisionTarget": {
+      "rva": "0x7767c",
+      "symbol_size": 16,
+      "matches": 1
+    },
+    "ModuleCountTarget": {
+      "rva": "0x726f4",
+      "symbol_size": 84,
+      "matches": 1
+    },
+    "ModuleInfo": {
+      "rva": "0x61098",
+      "symbol_size": 380,
+      "matches": 1
+    }
+  },
+  "verified_branch_stubs": {
+    "ButtonCount": {
+      "symbol": "Java_org_levimc_launcher_core_mods_inbuilt_ExternalModBridge_nativeGetExternalButtonCount",
+      "rva": "0x62f5c",
+      "size": 4,
+      "target_rva": "0x76358",
+      "target": "ButtonCountTarget"
+    },
+    "Revision": {
+      "symbol": "Java_org_levimc_launcher_core_mods_inbuilt_ExternalModBridge_nativeGetDrawCommandsRevision",
+      "rva": "0x65e20",
+      "size": 4,
+      "target_rva": "0x7767c",
+      "target": "RevisionTarget"
+    },
+    "ModuleCount": {
+      "symbol": "Java_org_levimc_launcher_core_mods_inbuilt_ExternalModBridge_nativeGetExternalModCount",
+      "rva": "0x6107c",
+      "size": 4,
+      "target_rva": "0x726f4",
+      "target": "ModuleCountTarget"
+    }
+  }
+}

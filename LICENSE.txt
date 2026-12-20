@@ -1,0 +1,379 @@
+CHUNKBASEUI PROPRIETARY NO-DERIVATIVES REDISTRIBUTION LICENSE
+Version 1.0 — 24 July 2026
+
+Copyright © 2026 TheRealBatu. All rights reserved.
+
+IMPORTANT: THIS IS A PROPRIETARY LICENSE, NOT AN OPEN-SOURCE LICENSE.
+
+By downloading, installing, executing, copying, possessing, publishing, sharing,
+hosting, distributing, or otherwise using the Software, you acknowledge that
+you have read, understood, and agreed to be bound by this License.
+
+================================================================
+1. DEFINITIONS
+================================================================
+
+1.1 “Licensor” means TheRealBatu, or a successor that lawfully owns the
+applicable rights in the Software.
+
+1.2 “Software” means ChunkBaseUI, including every version, update, patch,
+fix, build, native library, .levipack package, source archive, source file,
+script, configuration file, manifest, documentation, report, signature,
+offset, database, embedded resource, icon, image, user-interface design,
+layout, artwork, text, and other material supplied with or derived from
+ChunkBaseUI, but only to the extent such material is owned or controlled by
+the Licensor.
+
+1.3 “Official Package” means an exact, complete, unmodified copy of a
+ChunkBaseUI release published or expressly approved by the Licensor.
+
+1.4 “Modification” includes any alteration, patch, edit, translation, port,
+adaptation, conversion, correction, optimization, recompile, rebuild, fork,
+merge, extraction, replacement, injection, removal, renaming, repackaging,
+manifest change, configuration change, asset change, binary change, or other
+change to the Software.
+
+1.5 “Derivative Work” includes any modified, adapted, translated, ported,
+reconstructed, reimplemented, converted, forked, or substantially copied
+version of the Software or any part of it.
+
+1.6 “Written Permission” means express permission issued by the Licensor
+through an official account, message, agreement, or other verifiable written
+communication. Silence, prior access, possession of source code, or informal
+discussion does not constitute permission.
+
+================================================================
+2. OWNERSHIP AND RESERVATION OF RIGHTS
+================================================================
+
+2.1 The Software is licensed, not sold.
+
+2.2 The Licensor retains all rights, title, and interest in the Software that
+are not expressly granted by this License.
+
+2.3 No copyright, trademark, trade-dress, design, source-code, patent,
+confidential-information, or other proprietary right is transferred to you.
+
+2.4 All rights not expressly granted are reserved.
+
+================================================================
+3. LIMITED USE PERMISSION
+================================================================
+
+Subject to full compliance with this License, the Licensor grants you a
+limited, revocable, non-exclusive, non-transferable, non-sublicensable license
+to:
+
+(a) install and run an Official Package for personal use; and
+
+(b) make a reasonable number of private backup copies of an Official Package.
+
+No other right is granted.
+
+================================================================
+4. LIMITED REDISTRIBUTION PERMISSION
+================================================================
+
+You may redistribute an Official Package only when every condition below is
+satisfied:
+
+4.1 The package must remain complete, byte-for-byte unmodified, and in its
+original archive format.
+
+4.2 The original filename, internal directory structure, native library,
+manifest, version number, author name, icon, notices, hashes, and this License
+must remain unchanged.
+
+4.3 You must redistribute the complete Official Package. You may not extract,
+separate, replace, omit, inject, recompress, wrap, bundle, convert, or
+repackage any component.
+
+4.4 Redistribution must be free of charge. You may not sell, rent, license,
+auction, exchange, monetize, paywall, subscription-lock, advertise as a paid
+benefit, or require a donation, membership, purchase, or other consideration
+to obtain the Software.
+
+4.5 You may not bundle the Software with another mod, launcher, installer,
+client, pack, collection, application, service, or download without prior
+Written Permission.
+
+4.6 You must clearly identify TheRealBatu as the author and copyright holder
+of the Licensor-owned portions.
+
+4.7 You may not claim that you created, maintain, sponsor, endorse, own, or
+officially represent ChunkBaseUI.
+
+4.8 You may not use a misleading title, filename, version, logo, description,
+or screenshot that suggests your redistributed copy is a different, modified,
+improved, official, or exclusive release.
+
+4.9 You must remove a redistributed copy promptly if the Licensor requests
+its removal or if you discover that it is not an exact Official Package.
+
+4.10 Sharing a link to an official Licensor-controlled download page is
+preferred over rehosting.
+
+================================================================
+5. ABSOLUTELY PROHIBITED ACTS
+================================================================
+
+Unless the Licensor grants prior Written Permission, you must not, directly
+or indirectly:
+
+5.1 modify, edit, patch, fix, update, translate, port, adapt, convert,
+recompile, rebuild, fork, merge, remix, or otherwise alter the Software;
+
+5.2 create, publish, distribute, commission, or assist with any Derivative
+Work;
+
+5.3 recreate, clone, trace, reconstruct, reproduce, or reimplement the
+Software, its source code, native logic, assets, interface, layout, icon,
+artwork, documentation, signatures, offsets, or other protected expression
+by copying, extraction, observation, reverse engineering, automated analysis,
+or substantial imitation;
+
+5.4 reverse engineer, decompile, disassemble, debug, dump, decrypt,
+deobfuscate, decode, inspect, instrument, hook, intercept, scan, extract,
+derive, or attempt to recover source code, algorithms, structures,
+signatures, symbols, offsets, keys, assets, or implementation details;
+
+5.5 bypass, disable, remove, interfere with, or circumvent any technical
+restriction, integrity check, version check, signature check, access control,
+license notice, attribution, or protective measure;
+
+5.6 rename the Software, change its package identity, alter its manifest,
+change its author, change its version, replace its icon, or present it under
+another project or brand;
+
+5.7 upload or publish the Software or its source code to a source-code
+repository, paste site, package registry, mod-development workspace, model
+dataset, training corpus, reverse-engineering database, or collaborative
+editing platform;
+
+5.8 use the Software, its source code, binaries, assets, screenshots,
+documentation, or extracted information to train, fine-tune, evaluate,
+benchmark, or supply data to an artificial-intelligence or machine-learning
+system;
+
+5.9 sublicense, assign, transfer, pledge, lease, or grant rights in the
+Software to another person;
+
+5.10 use the Software or any extracted portion for commercial development,
+client work, paid commissions, hosted services, advertisements, sponsorships,
+or revenue-generating products;
+
+5.11 remove, hide, alter, or falsify copyright, authorship, attribution,
+license, trademark, or provenance notices; or
+
+5.12 encourage, instruct, fund, commission, enable, or assist another person
+to perform any prohibited act.
+
+The restrictions in this Section apply only to the maximum extent permitted
+by applicable law. They do not prohibit an act that applicable law expressly
+permits and does not allow the parties to restrict by contract.
+
+================================================================
+6. NO PERMISSION TO CREATE COMPETING COPIES
+================================================================
+
+Possession of the Software does not grant permission to use its protected
+code, assets, structure, documentation, or implementation details to create a
+replacement, substitute, competing copy, compatible clone, unofficial port,
+or functionally similar product derived from the Software.
+
+This Section does not claim ownership of general ideas, facts, procedures,
+methods of operation, public APIs, or independently created work that does
+not copy protected expression or confidential implementation material.
+
+================================================================
+7. TRADEMARKS, NAMES, AND BRANDING
+================================================================
+
+7.1 No right is granted to use “ChunkBaseUI,” “TheRealBatu,” associated
+logos, icons, branding, or confusingly similar names except as strictly
+necessary to identify an exact, authorized redistribution.
+
+7.2 You may not register or use a domain, account, package identifier,
+repository, product name, or social-media identity that falsely suggests
+official status or affiliation.
+
+7.3 References to third-party products, services, games, websites, names, or
+marks remain the property of their respective owners.
+
+================================================================
+8. THIRD-PARTY MATERIALS
+================================================================
+
+8.1 This License applies only to material owned or controlled by the
+Licensor.
+
+8.2 Third-party libraries, APIs, websites, trademarks, images, code, and
+other materials remain governed by their respective owners and licenses.
+
+8.3 Nothing in this License restricts rights that a third-party license
+independently grants to you.
+
+8.4 You must preserve every third-party copyright notice, attribution,
+license text, and source-offer requirement included with the Software.
+
+8.5 ChunkBaseUI does not grant ownership of Minecraft, Chunkbase, Android,
+WebView, LeviLauncher, LeviLaunchroid, preloader-android, or any other
+third-party product, service, code, content, or mark.
+
+================================================================
+9. PERMISSION REQUESTS
+================================================================
+
+9.1 Requests to modify, translate, port, fork, redistribute in a bundle,
+publish source code, use commercially, or create a derivative must be made
+to the Licensor before the activity begins.
+
+9.2 Permission is valid only for the specific person, project, version,
+purpose, platform, and period expressly stated in the Written Permission.
+
+9.3 Permission for one act or version does not imply permission for another.
+
+9.4 The Licensor may impose attribution, source-disclosure, fee, security,
+distribution, audit, or other conditions when granting permission.
+
+================================================================
+10. REPORTING UNAUTHORIZED COPIES
+================================================================
+
+You are encouraged to report unauthorized, modified, falsely attributed,
+repackaged, commercialized, or suspicious copies of ChunkBaseUI to the
+Licensor through an official TheRealBatu communication channel.
+
+================================================================
+11. TERMINATION
+================================================================
+
+11.1 This License terminates automatically and immediately if you breach any
+term.
+
+11.2 Upon termination, you must immediately stop using and distributing the
+Software and delete every copy under your control, except copies that
+applicable law requires you to retain.
+
+11.3 Termination does not limit the Licensor’s right to seek removal,
+injunctive relief, damages, account termination, platform enforcement, or
+other lawful remedies.
+
+11.4 Sections concerning ownership, restrictions, third-party materials,
+disclaimers, liability, enforcement, governing law, and interpretation
+survive termination.
+
+================================================================
+12. ENFORCEMENT AND REMEDIES
+================================================================
+
+12.1 Unauthorized copying, modification, creation of derivative works,
+repackaging, reverse engineering, commercial use, or redistribution may
+constitute copyright infringement, breach of contract, trademark
+infringement, passing off, misuse of confidential information, or another
+violation of law.
+
+12.2 The Licensor may issue takedown notices, platform reports, cease-and-
+desist demands, access revocations, and legal claims where appropriate.
+
+12.3 You acknowledge that unauthorized disclosure or modification may cause
+harm that cannot be adequately remedied by monetary damages alone. The
+Licensor may seek injunctive or equitable relief where permitted by law.
+
+================================================================
+13. DISCLAIMER OF WARRANTY
+================================================================
+
+THE SOFTWARE IS PROVIDED “AS IS” AND “AS AVAILABLE,” WITHOUT WARRANTIES OF
+ANY KIND, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT,
+SECURITY, COMPATIBILITY, RELIABILITY, OR ERROR-FREE OPERATION.
+
+YOU USE THE SOFTWARE AT YOUR OWN RISK.
+
+================================================================
+14. LIMITATION OF LIABILITY
+================================================================
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE LICENSOR WILL NOT BE LIABLE FOR
+ANY INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, CONSEQUENTIAL, OR PUNITIVE
+LOSS, OR FOR LOSS OF DATA, ACCOUNTS, PROFITS, REVENUE, BUSINESS, DEVICE
+ACCESS, GAME ACCESS, OR GOODWILL ARISING FROM OR RELATED TO THE SOFTWARE.
+
+Nothing in this License excludes liability that applicable law does not
+permit to be excluded.
+
+================================================================
+15. INDEMNITY
+================================================================
+
+To the maximum extent permitted by law, you agree to indemnify and hold the
+Licensor harmless from claims, losses, liabilities, costs, and expenses
+arising from your unauthorized modification, distribution, commercial use,
+misrepresentation, or breach of this License.
+
+================================================================
+16. GOVERNING LAW AND JURISDICTION
+================================================================
+
+16.1 This License is governed by the laws of Malaysia, without regard to
+conflict-of-law principles.
+
+16.2 Subject to any mandatory consumer or statutory rights, disputes relating
+to this License are subject to the exclusive jurisdiction of the competent
+courts of Malaysia.
+
+================================================================
+17. SEVERABILITY
+================================================================
+
+If any provision is held invalid or unenforceable, it will be enforced to
+the maximum lawful extent and the remaining provisions will continue in
+effect.
+
+================================================================
+18. NO WAIVER
+================================================================
+
+Failure or delay by the Licensor to enforce a provision does not waive that
+provision or any other right.
+
+================================================================
+19. ENTIRE AGREEMENT AND CHANGES
+================================================================
+
+19.1 This License is the entire agreement governing the rights granted here,
+unless a separate written agreement signed or expressly issued by the
+Licensor applies.
+
+19.2 The Licensor may publish a revised license for future releases. A
+revised license does not retroactively expand rights granted for an earlier
+release unless it expressly says so.
+
+================================================================
+20. PRIORITY
+================================================================
+
+If this License conflicts with:
+
+(a) a mandatory provision of applicable law, the mandatory law controls only
+to the required extent;
+
+(b) a third-party license, the third-party license controls only for that
+third-party material; or
+
+(c) a separate Written Permission from the Licensor, that Written Permission
+controls only within its expressly stated scope.
+
+================================================================
+SHORT NOTICE FOR PACKAGE DESCRIPTIONS
+================================================================
+
+ChunkBaseUI is proprietary software © 2026 TheRealBatu.
+Exact, unmodified redistribution is permitted only under the accompanying
+ChunkBaseUI Proprietary No-Derivatives Redistribution License. Modification,
+repackaging, reverse engineering, source publication, derivative works,
+commercial use, and unauthorized recreation are prohibited without prior
+written permission. Third-party components remain under their own licenses.
+
+END OF LICENSE

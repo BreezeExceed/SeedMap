@@ -1,0 +1,31 @@
+{
+  "release": "ChunkBaseUI 1.5.8",
+  "minecraft_target": "1.26.71.1",
+  "launcher_target": "1.7.8",
+  "minecraft_versions": [
+    "1.26.7*"
+  ],
+  "root_cause": {
+    "cause": "LeviLauncher v1.7.8 InbuiltOverlayManager.refreshExternalButtons uses indexed nativeGetExternalModCount/nativeGetExternalModInfo rather than the bulk list. Previous release only injected into bulk enumeration.",
+    "launcher_source": "https://github.com/LiteLDev/LeviLauncher-Android/blob/v1.7.8/app/src/main/java/org/levimc/launcher/core/mods/inbuilt/overlay/InbuiltOverlayManager.java",
+    "launcher_file_blob_sha": "a60913eafa90a9cb790bec98cc420fd6a7b5aa86",
+    "repair": "Return the same synthetic module through the count/index route. Reconcile missing launcher overlay on UI thread using handleExternalModuleToggle, preserving the native overlay and icons."
+  },
+  "binary_sha256": "14dc578ab856d219809fb1ed8297e86200aed2622c150bfc84664c67c7b3ac5b",
+  "levipack_sha256": "2ab68ea04c305dc53b97b5ff7fec506c95b5f1245c96aa69775c8451e891b0a5",
+  "verification": {
+    "compile_and_link": "PASS",
+    "game_elf_and_preloader_identity": "PASS",
+    "source_mask_uniqueness": "PASS 12/12",
+    "direct_branch_destinations": "PASS 3/3",
+    "indexed_enumeration_cpp_test": "PASS (zero, one and multiple original modules; invalid and maximum counts)",
+    "original_normal_pressed_pngs_in_binary": "PASS (byte-identical)",
+    "previous_assets_and_config": "PASS",
+    "previous_hook_mask_preservation": "PASS",
+    "packaged_binary_identity": "PASS",
+    "manifest_filter": "PASS",
+    "package_crc": "PASS",
+    "zip_compression_level": 9
+  },
+  "scope": "Launcher startup source and supplied native binaries inspected. Native build and host enumeration test passed. Actual in-game rendering not asserted."
+}

@@ -1,0 +1,52 @@
+name: Build MCSeedMapUI (ARM64)
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout source and Git LFS dependencies
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Install build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cmake ninja-build python3 binutils zip
+
+      - name: Install Android NDK r28c
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "ndk;28.2.13676358"
+          echo "NDK_ROOT=$ANDROID_HOME/ndk/28.2.13676358" >> "$GITHUB_ENV"
+
+      - name: Check dependency files
+        run: |
+          test -f deps/libpreloader.so || { echo "Missing deps/libpreloader.so"; exit 1; }
+          test -f deps/libminecraftpe.so || { echo "Missing deps/libminecraftpe.so"; exit 1; }
+
+      - name: Build and verify package
+        env:
+          PRELOADER_SO: ${{ github.workspace }}/deps/libpreloader.so
+          MINECRAFT_SO: ${{ github.workspace }}/deps/libminecraftpe.so
+        run: |
+          chmod +x scripts/build-arm64.sh
+          bash scripts/build-arm64.sh
+
+      - name: Upload build outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: MCSeedMapUI-1.5.8-ARM64
+          path: |
+            build-arm64/ChunkBaseUI_1.5.8.levipack
+            build-arm64/libchunkbase_ui.so
+          if-no-files-found: error
+          retention-days: 14

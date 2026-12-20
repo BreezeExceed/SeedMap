@@ -1,0 +1,169 @@
+{
+  "minecraft": {
+    "version_label": "1.26.71.1",
+    "library": "libminecraftpe.so",
+    "size": 340430632,
+    "sha256": "7ae9279191234d091f3c987ecb08014c45ee220e2bd735f3a63bae28c0e8d329",
+    "gnu_build_id": "fe42af0577971740c92ff18cd32978ef4287d824",
+    "architecture": "AArch64",
+    "android_api": 26
+  },
+  "levilauncher": {
+    "version_label": "1.7.8",
+    "library": "libpreloader.so",
+    "size": 15332704,
+    "sha256": "27879afa43167230ca826a2b399ac993c8703136fb6b756460148f0146cd9db8",
+    "gnu_build_id": "082a08c06a6f12c4c446a67cf6d79740a1055404",
+    "architecture": "AArch64",
+    "android_api": 28,
+    "bundle_label": "Supplied LeviLauncher Android 1.7.8 dependency bundle, preloader-android-0.2.3 SDK"
+  },
+  "compiler": {
+    "ndk": "r28c",
+    "target": "aarch64-linux-android28",
+    "platform": "arm64-v8a"
+  },
+  "bridge_abi": {
+    "Infos": {
+      "symbol": "Java_org_levimc_launcher_core_mods_inbuilt_ExternalModBridge_nativeGetExternalModsInfo",
+      "rva": "0x62820",
+      "symbol_size": 464,
+      "wildcard_signature": "FF ?? ?? D1 FD 7B 05 A9 F7 33 00 F9 F6 57 07 A9 F4 4F 08 A9 FD 43 01 91 55 D0 3B D5 F3 03 00 AA A8 16 40 F9 A8 83 1F F8 BF 7F 3E A9 BF 03 1F F8",
+      "match_count": 1
+    },
+    "Toggle": {
+      "symbol": "Java_org_levimc_launcher_core_mods_inbuilt_ExternalModBridge_nativeToggleExternalMod",
+      "rva": "0x62da0",
+      "symbol_size": 128,
+      "wildcard_signature": "FD 7B ?? A9 F5 0B 00 F9 F4 4F 02 A9 FD 03 00 91 ?? ?? ?? ?? 08 00 40 F9 F3 03 02 AA E1 03 02 AA E2 03 1F AA F5 03 03 2A F4 03 00 AA 08 A5 42 F9",
+      "match_count": 1
+    },
+    "Config": {
+      "symbol": "Java_org_levimc_launcher_core_mods_inbuilt_ExternalModBridge_nativeSetExternalModConfig",
+      "rva": "0x62e20",
+      "symbol_size": 316,
+      "wildcard_signature": "FD 7B ?? A9 F9 0B 00 F9 F8 5F 02 A9 F6 57 03 A9 F4 4F 04 A9 FD 03 00 91 ?? ?? ?? ?? F5 03 03 AA ?? ?? ?? ?? 08 00 40 F9 F3 03 02 AA E1 03 02 AA",
+      "match_count": 1
+    },
+    "Draw": {
+      "symbol": "Java_org_levimc_launcher_core_mods_inbuilt_ExternalModBridge_nativeGetDrawCommands",
+      "rva": "0x65e24",
+      "symbol_size": 2416,
+      "wildcard_signature": "FF ?? ?? D1 FD 7B 0F A9 FC 6F 10 A9 FA 67 11 A9 F8 5F 12 A9 F6 57 13 A9 F4 4F 14 A9 FD C3 03 91 5C D0 3B D5 F4 03 00 AA 88 17 40 F9 A8 03 1F F8",
+      "match_count": 1
+    },
+    "ButtonInfo": {
+      "symbol": "Java_org_levimc_launcher_core_mods_inbuilt_ExternalModBridge_nativeGetExternalButtonInfo",
+      "rva": "0x62f60",
+      "symbol_size": 5264,
+      "wildcard_signature": "FD 7B BB A9 FC 67 01 A9 F8 5F 02 A9 F6 57 03 A9 F4 4F 04 A9 FD 03 00 91 FF ?? ?? D1 00 E4 00 6F 56 D0 3B D5 F4 03 00 AA C8 16 40 F9 F5 03 18 91",
+      "match_count": 1
+    },
+    "ButtonIcon": {
+      "symbol": "Java_org_levimc_launcher_core_mods_inbuilt_ExternalModBridge_nativeGetExternalButtonIconBytes",
+      "rva": "0x64830",
+      "symbol_size": 460,
+      "wildcard_signature": "FF ?? ?? D1 FD 7B 03 A9 F9 23 00 F9 F8 5F 05 A9 F6 57 06 A9 F4 4F 07 A9 FD C3 00 91 59 D0 3B D5 28 17 40 F9 A8 83 1F F8 ?? ?? ?? ?? 08 00 40 F9",
+      "match_count": 1
+    },
+    "ButtonEvent": {
+      "symbol": "Java_org_levimc_launcher_core_mods_inbuilt_ExternalModBridge_nativeDispatchExternalButtonEvent",
+      "rva": "0x649fc",
+      "symbol_size": 140,
+      "wildcard_signature": "E8 ?? 1C FC FD 7B 01 A9 F6 57 02 A9 F4 4F 03 A9 FD 43 00 91 ?? ?? ?? ?? 08 00 40 F9 F3 03 02 AA E1 03 02 AA E2 03 1F AA 08 40 20 1E F5 03 03 2A",
+      "match_count": 1
+    },
+    "KeyEvent": {
+      "symbol": "Java_org_levimc_launcher_preloader_PreloaderInput_nativeOnKeyEvent",
+      "rva": "0x6fb2c",
+      "symbol_size": 44,
+      "wildcard_signature": "FD 7B ?? A9 FD 03 00 91 88 1C 00 12 E1 03 03 2A E0 03 02 2A 1F 05 00 71 E2 17 9F 1A ?? ?? ?? ??",
+      "match_count": 1
+    },
+    "ButtonCountTarget": {
+      "symbol": "_ZN2pl7runtime24GetRegisteredButtonCountEv",
+      "rva": "0x76358",
+      "symbol_size": 84,
+      "wildcard_signature": "FD 7B ?? A9 F4 4F 01 A9 FD 03 00 91 1F 20 03 D5 ?? ?? ?? ?? E0 03 13 AA ?? ?? ?? ?? 1F 20 03 D5 ?? ?? ?? ?? E0 03 13 AA 08 25 40 A9 28 01 08 CB 29 1E 9E 52",
+      "match_count": 1
+    },
+    "RevisionTarget": {
+      "symbol": "_ZN2pl7runtime23GetDrawCommandsRevisionEv",
+      "rva": "0x7767c",
+      "symbol_size": 16,
+      "wildcard_signature": "1F 20 03 D5 ?? ?? ?? ?? 00 FD DF C8 C0 03 5F D6",
+      "match_count": 1
+    },
+    "ModuleCountTarget": {
+      "symbol": "_ZN2pl7runtime24GetRegisteredModuleCountEv",
+      "rva": "0x726f4",
+      "symbol_size": 84,
+      "wildcard_signature": "FD 7B ?? A9 F4 4F 01 A9 FD 03 00 91 1F 20 03 D5 ?? ?? ?? ?? E0 03 13 AA ?? ?? ?? ?? 1F 20 03 D5 ?? ?? ?? ?? E0 03 13 AA 08 25 40 A9 28 01 08 CB E9 F4 86 52 08 FD 44 D3 A9 37 BD 72 14 7D 09 1B",
+      "match_count": 1
+    },
+    "ModuleInfo": {
+      "symbol": "Java_org_levimc_launcher_core_mods_inbuilt_ExternalModBridge_nativeGetExternalModInfo",
+      "rva": "0x61098",
+      "symbol_size": 380,
+      "wildcard_signature": "FF ?? ?? D1 FD 7B ?? A9 FC 57 ?? A9 F4 4F ?? A9 FD ?? ?? 91 54 D0 3B D5 00 E4 00 6F F3 03 00 AA 88 16 40 F9 A8 83 ?? F8 E8 C3 ?? 91 FF 63 ?? F9 FF 7B ?? F9 E0 83 ?? AD E0 83 ?? AD E0 83 ?? AD",
+      "match_count": 1
+    }
+  },
+  "runtime_hook_plan": {
+    "strategy": "Named symbols and twelve unique masked AArch64 patterns, including both module enumeration routes (bulk and indexed) plus three direct branch targets. No hardcoded runtime RVAs.",
+    "required": [
+      "Infos",
+      "Config",
+      "Draw",
+      "ButtonCountTarget",
+      "ButtonInfo",
+      "ButtonIcon",
+      "ButtonEvent",
+      "RevisionTarget",
+      "KeyEvent",
+      "Toggle",
+      "ModuleCountTarget",
+      "ModuleInfo"
+    ],
+    "optional": [],
+    "android_input": "PreloaderInput.nativeOnKeyEvent (keyCode, unicodeChar, isDown) returns boolean, 44-byte arm64 JNI stub"
+  },
+  "minecraft_versions": [
+    "1.26.7*"
+  ],
+  "minecraft_validation_note": "Verified supplied 1.26.71.1 ELF64 AArch64; game library is not patched. Manifest intentionally selects only 1.26.7*. Compatibility beyond verified binaries is conditional on stable launcher API and matching signatures.",
+  "branch_stubs": {
+    "ButtonCount": {
+      "symbol": "Java_org_levimc_launcher_core_mods_inbuilt_ExternalModBridge_nativeGetExternalButtonCount",
+      "rva": "0x62f5c",
+      "size": 4,
+      "target_rva": "0x76358",
+      "target": "ButtonCountTarget"
+    },
+    "Revision": {
+      "symbol": "Java_org_levimc_launcher_core_mods_inbuilt_ExternalModBridge_nativeGetDrawCommandsRevision",
+      "rva": "0x65e20",
+      "size": 4,
+      "target_rva": "0x7767c",
+      "target": "RevisionTarget"
+    },
+    "ModuleCount": {
+      "symbol": "Java_org_levimc_launcher_core_mods_inbuilt_ExternalModBridge_nativeGetExternalModCount",
+      "rva": "0x6107c",
+      "size": 4,
+      "target_rva": "0x726f4",
+      "target": "ModuleCountTarget"
+    }
+  },
+  "historical_preloader_reference": {
+    "version_label": "1.5.27",
+    "sha256": "4afc1e102df56450857b4a15409550430fd5525a4fb10c9b03ec36722e4375aa",
+    "note": "Historical fingerprint and hook patterns from supplied v1.5.6 source; original binary not included in the current dependency bundle."
+  },
+  "floating_button_fix": {
+    "cause": "LeviLauncher v1.7.8 InbuiltOverlayManager.refreshExternalButtons uses indexed nativeGetExternalModCount/nativeGetExternalModInfo rather than the bulk list. Previous release only injected into bulk enumeration.",
+    "launcher_source": "https://github.com/LiteLDev/LeviLauncher-Android/blob/v1.7.8/app/src/main/java/org/levimc/launcher/core/mods/inbuilt/overlay/InbuiltOverlayManager.java",
+    "launcher_file_blob_sha": "a60913eafa90a9cb790bec98cc420fd6a7b5aa86",
+    "repair": "Return the same synthetic module through the count/index route. Reconcile missing launcher overlay on UI thread using handleExternalModuleToggle, preserving the native overlay and icons."
+  }
+}

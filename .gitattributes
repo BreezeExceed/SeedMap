@@ -1,0 +1,7 @@
+deps/*.so filter=lfs diff=lfs merge=lfs -text\n
+MCSeedMapUI/deps/*.so filter=lfs diff=lfs merge=lfs -text
+*.so filter=lfs diff=lfs merge=lfs -text
+*.jar filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.mcworld filter=lfs diff=lfs merge=lfs -text
+*.mcpack filter=lfs diff=lfs merge=lfs -text

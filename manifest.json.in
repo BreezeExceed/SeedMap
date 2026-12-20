@@ -1,0 +1,11 @@
+{
+  "type": "preload-native",
+  "name": "ChunkBaseUI",
+  "author": "TheRealBatu",
+  "version": "1.5.8",
+  "entry": "libchunkbase_ui.so",
+  "icon": "resources/chunkbase_button.png",
+  "minecraft_versions": [
+    "1.26.7*"
+  ]
+}
