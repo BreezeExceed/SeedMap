@@ -11,9 +11,9 @@
   "levilauncher": {
     "version_label": "1.7.8",
     "library": "libpreloader.so",
-    "size": 15332704,
-    "sha256": "27879afa43167230ca826a2b399ac993c8703136fb6b756460148f0146cd9db8",
-    "gnu_build_id": "082a08c06a6f12c4c446a67cf6d79740a1055404",
+    "size": 15329848,
+    "sha256": "a697aef8a189b2818a8c01bf91a88297d8ee98e5b63de5fb2a64d5f0a3cff17c",
+    "gnu_build_id": "49df705695b434581712f920d3cee307fdb69d3f",
     "architecture": "AArch64",
     "android_api": 28,
     "bundle_label": "Supplied LeviLauncher Android 1.7.8 dependency bundle, preloader-android-0.2.3 SDK"
